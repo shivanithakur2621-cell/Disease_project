@@ -1,0 +1,977 @@
+/* ========= GLOBAL ========= */
+
+html{
+scroll-behavior:smooth;
+}
+
+
+:root{
+--primary:#2bb3a3;
+--secondary:#0f4c75;
+--light:#f5fefe;
+}
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#ffffff;
+color:#333;
+line-height:1.6;
+}
+
+/* ========= NAVBAR ========= */
+/* ================= NAVBAR ================= */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 60px;
+background:#ffffff;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+z-index:1000;
+box-shadow:0 2px 10px rgba(0,0,0,0.08);
+font-family:'Poppins', sans-serif;
+}
+
+/* LOGO */
+
+.logo{
+font-size:22px;
+font-weight:700;
+color:#333;
+margin:0;
+}
+
+
+/* NAVIGATION LINKS */
+
+.nav-links{
+display:flex;
+gap:35px;
+list-style:none;
+margin:0;
+padding:0;
+}
+
+.nav-links li{
+list-style:none;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+transition:0.3s;
+}
+
+.nav-links a:hover{
+color:#007bff;
+}
+
+
+/* FIND DISEASE BUTTON */
+
+.find-btn{
+background:linear-gradient(135deg,#007bff,#00c6ff);
+color:white;
+padding:10px 25px;
+border-radius:30px;
+font-weight:600;
+text-decoration:none;
+transition:0.3s;
+box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+.find-btn:hover{
+transform:translateY(-3px);
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+.find-btn:active{
+transform:scale(0.95);
+}
+
+
+/* FIX PAGE CONTENT UNDER NAVBAR */
+
+body{
+margin:0;
+padding-top:90px;
+}
+
+/* ========= HERO ========= */
+.hero{
+position:relative;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+/* text-align:center; */
+color:white;
+overflow:hidden;
+}
+
+.slider{
+position:absolute;
+inset:0;
+}
+.slider img{
+    width: 100%     ;
+}
+.slide{
+position:absolute;
+width: 100%!important;;
+height:100%;
+object-fit:cover;
+opacity:0;
+transition:opacity 1.2s ease;
+}
+
+.slide.active{
+opacity:1;
+}
+
+.overlay{
+position:absolute;
+inset:0;
+background:rgba(0,0,0,.55);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+max-width:700px;
+text-align: center;
+}
+
+.hero h1{
+font-size:52px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:25px;
+}
+
+/* ========= BUTTON ========= */
+.btn{
+background:var(--primary);
+padding:14px 32px;
+border-radius:40px;
+color:white;
+text-decoration:none;
+font-weight:600;
+display:inline-block;
+transition:.3s;
+}
+
+.btn:hover{
+background:#239b8e;
+transform:translateY(-3px);
+}
+
+/* ========= ABOUT DOCTOR ========= */
+.about-doctor{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:70px;
+padding:90px 10%;
+background:#f9ffff;
+flex-wrap:wrap;
+}
+
+.doctor-image img{
+width:330px;
+height:400px;
+object-fit:cover;
+border-radius:22px;
+box-shadow:0 18px 40px rgba(0,0,0,.18);
+transition:.4s;
+}
+
+.doctor-image img:hover{
+transform:scale(1.05);
+}
+
+.doctor-info{
+max-width:600px;
+}
+
+.doctor-info h2{
+color:var(--secondary);
+font-size:36px;
+margin-bottom:8px;
+}
+
+.doctor-info h4{
+color:var(--primary);
+margin-bottom:18px;
+}
+
+.doctor-info p{
+margin-bottom:16px;
+color:#555;
+}
+
+/* ========= SERVICES ========= */
+.services-section{
+padding:90px 10%;
+background:white;
+text-align:center;
+}
+
+.section-heading{
+font-size:38px;
+color:var(--secondary);
+margin-bottom:55px;
+}
+
+.services-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:35px;
+}
+
+.service-box{
+background:#f8ffff;
+padding:35px 25px;
+border-radius:22px;
+box-shadow:0 12px 30px rgba(0,0,0,.08);
+transition:.35s;
+cursor:pointer;
+}
+
+.service-box:hover{
+transform:translateY(-12px);
+background:var(--primary);
+color:white;
+box-shadow:0 20px 45px rgba(0,0,0,.18);
+}
+
+.service-box .icon{
+font-size:45px;
+margin-bottom:15px;
+transition:.3s;
+}
+
+.service-box:hover .icon{
+transform:scale(1.2);
+}
+
+.service-box h3{
+margin-bottom:10px;
+}
+
+/* REGISTER PAGE BACKGROUND */
+
+.register-wrapper{
+display:flex;
+justify-content:center;
+align-items:center;
+height:85vh;
+background:linear-gradient(135deg,#e3f2fd,#f1f8ff);
+}
+
+/* REGISTER CARD */
+
+.register-card{
+background:white;
+padding:40px;
+width:360px;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+text-align:center;
+animation:fadeIn 0.6s ease;
+}
+
+.register-card h3{
+margin-bottom:25px;
+font-weight:600;
+color:#333;
+}
+
+/* CONTACT SECTION */
+
+.contact-section{
+padding:80px 10%;
+background:#f8fbff;
+text-align:center;
+}
+
+.contact-title{
+font-size:32px;
+font-weight:700;
+color:#1c3d5a;
+margin-bottom:10px;
+}
+
+.contact-subtitle{
+color:#6c757d;
+margin-bottom:40px;
+}
+
+/* FORM */
+
+.contact-form{
+max-width:700px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.form-row{
+display:flex;
+gap:15px;
+}
+
+.form-row input{
+flex:1;
+}
+
+/* INPUTS */
+
+.contact-form input,
+.contact-form textarea{
+padding:12px 15px;
+border-radius:8px;
+border:1px solid #ddd;
+font-family:'Poppins',sans-serif;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+border-color:#007bff;
+outline:none;
+}
+
+/* BUTTON */
+
+.contact-btn{
+background:linear-gradient(135deg,#007bff,#00d4ff);
+color:white;
+border:none;
+padding:12px;
+border-radius:30px;
+font-weight:600;
+cursor:pointer;
+transition:0.3s;
+}
+
+.contact-btn:hover{
+transform:translateY(-2px);
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* INPUT STYLE */
+
+.input-group input{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:1px solid #ddd;
+border-radius:8px;
+font-size:14px;
+transition:0.3s;
+}
+
+.input-group input:focus{
+border-color:#007bff;
+outline:none;
+box-shadow:0 0 6px rgba(0,123,255,0.3);
+}
+
+/* REGISTER BUTTON */
+
+.register-btn{
+width:100%;
+padding:12px;
+border:none;
+background:linear-gradient(135deg,#007bff,#00d4ff);
+color:white;
+font-size:15px;
+font-weight:600;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.register-btn:hover{
+transform:translateY(-2px);
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* LOGIN TEXT */
+
+.login-text{
+margin-top:15px;
+font-size:14px;
+}
+
+.login-text a{
+color:#007bff;
+text-decoration:none;
+font-weight:500;
+}
+
+/* FADE ANIMATION */
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* ========= FOOTER ========= */
+.main-footer{
+background:#0b2c3d;
+color:#eee;
+margin-top:0;
+}
+
+.footer-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:45px;
+padding:70px 10%;
+align-items:start;
+}
+
+.footer-col h3{
+margin-bottom:18px;
+color:#fff;
+}
+
+.footer-col p{
+opacity:.9;
+line-height:1.7;
+}
+
+.footer-links{
+list-style:none;
+padding:0;
+}
+
+.footer-links li{
+margin:10px 0;
+}
+
+.footer-links a{
+color:#ccc;
+text-decoration:none;
+transition:.3s;
+}
+
+.footer-links a:hover{
+color:var(--primary);
+padding-left:6px;
+}
+
+/* MAP */
+.map iframe{
+width:100%;
+height:230px;
+border:none;
+border-radius:14px;
+}
+
+/* SIGNATURE */
+.signature{
+width:140px;
+margin-top:15px;
+filter:brightness(1.1);
+}
+
+.sign-name{
+color:var(--primary);
+font-weight:600;
+margin-top:6px;
+}
+
+/* FOOTER BOTTOM */
+.footer-bottom{
+text-align:center;
+background:#081f2b;
+padding:16px;
+font-size:14px;
+letter-spacing:.5px;
+}
+
+/* ========= MOBILE ========= */
+@media(max-width:900px){
+
+.hero h1{font-size:36px}
+.hero p{font-size:16px}
+
+.about-doctor{
+flex-direction:column;
+text-align:center;
+}
+
+nav ul{
+gap:18px;
+}
+
+}
+/* ===== APPOINTMENT  ===== */
+.appointment-section{
+padding:80px 10%;
+background:#f4f8fb;
+display:flex;
+justify-content:center;
+}
+
+.appointment-container{
+background:white;
+padding:40px;
+border-radius:12px;
+width:600px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.appointment-container h2{
+text-align:center;
+margin-bottom:30px;
+color:#1c3d5a;
+}
+
+.form-row{
+display:flex;
+gap:15px;
+margin-bottom:15px;
+}
+
+.form-row input,
+.form-row select{
+flex:1;
+}
+
+input,select,textarea{
+width:100%;
+padding:12px;
+border-radius:8px;
+border:1px solid #ddd;
+font-family:'Poppins',sans-serif;
+}
+
+textarea{
+margin-top:10px;
+}
+
+.appointment-btn{
+margin-top:15px;
+width:100%;
+padding:12px;
+border:none;
+background:linear-gradient(135deg,#007bff,#00d4ff);
+color:white;
+font-weight:600;
+border-radius:30px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.appointment-btn:hover{
+transform:translateY(-2px);
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* ===== ABOUT DOCTOR PREMIUM DESIGN ===== */
+
+.about-doctor{
+padding:100px 8%;
+background:linear-gradient(to right,#f8ffff,#eef9fb);
+display:flex;
+justify-content:center;
+}
+
+.doctor-card{
+display:grid;
+grid-template-columns:380px 1fr;
+align-items:center;
+gap:60px;
+max-width:1100px;
+}
+
+/* IMAGE */
+.doctor-image{
+position:relative;
+}
+
+.doctor-image img{
+width:100%;
+height:450px;
+object-fit:cover;
+border-radius:30px;
+box-shadow:0 25px 60px rgba(0,0,0,.25);
+}
+
+/* floating border */
+.doctor-image::before{
+content:"";
+position:absolute;
+top:-15px;
+left:-15px;
+right:15px;
+bottom:15px;
+border:3px solid var(--primary);
+border-radius:30px;
+z-index:-1;
+}
+
+/* INFO */
+.doctor-info{
+background:white;
+padding:45px;
+border-radius:28px;
+box-shadow:0 20px 55px rgba(0,0,0,.12);
+}
+
+.badge{
+display:inline-block;
+background:var(--primary);
+color:white;
+padding:6px 14px;
+border-radius:20px;
+font-size:13px;
+margin-bottom:12px;
+}
+
+.doctor-info h2{
+font-size:38px;
+color:var(--secondary);
+margin-bottom:5px;
+}
+
+.doctor-info h4{
+color:var(--primary);
+margin-bottom:18px;
+font-weight:600;
+}
+
+.doctor-info p{
+color:#555;
+line-height:1.8;
+margin-bottom:18px;
+}
+
+/* MOBILE */
+@media(max-width:900px){
+
+.doctor-card{
+grid-template-columns:1fr;
+text-align:center;
+}
+
+.doctor-image img{
+height:380px;
+}
+
+.doctor-image::before{
+display:none;
+}
+
+}
+
+/* CONTACT PAGE */
+/* .contact-hero{
+background:linear-gradient(135deg,#0f4c75,#2bb3a3);
+color:white;
+text-align:center;
+padding:80px 20px;
+}
+
+.contact-page{
+padding:80px 10%;
+background:#f7fcfd;
+}
+
+.contact-container{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+max-width:1100px;
+margin:auto;
+}
+
+.contact-info{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.contact-form{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+padding:12px;
+border-radius:10px;
+border:1px solid #ddd;
+}
+
+@media(max-width:900px){
+.contact-container{
+grid-template-columns:1fr;
+}
+}
+ */
+
+.symptom-card{
+border-radius:12px;
+padding:18px;
+background:white;
+border:1px solid #eaeaea;
+transition:0.3s;
+}
+
+.symptom-card:hover{
+transform:translateY(-5px);
+box-shadow:0 8px 20px rgba(0,0,0,0.12);
+}
+
+.symptom-item{
+margin-bottom:18px;
+}
+
+.form-check-label{
+font-weight:500;
+}
+
+/* SERVICES */
+
+body{
+font-family:'Poppins',sans-serif;
+background:#f4f7fb;
+margin:0;
+}
+
+/* section */
+
+.symptom-section{
+padding:60px 40px;
+}
+
+/* title */
+
+.title{
+text-align:center;
+font-size:36px;
+font-weight:700;
+color:#1c3d5a;
+}
+
+.subtitle{
+text-align:center;
+color:#666;
+margin-bottom:30px;
+}
+
+/* search */
+
+#symptomSearch{
+display:block;
+margin:20px auto 40px auto;
+width:350px;
+padding:12px 18px;
+border-radius:30px;
+border:1px solid #ccc;
+box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* grid */
+
+.symptom-grid{
+display:grid;
+grid-template-columns:repeat(6,1fr);
+gap:15px;
+}
+
+/* card */
+
+.symptom-card{
+background:white;
+padding:12px 14px;
+border-radius:10px;
+display:flex;
+align-items:center;
+gap:8px;
+cursor:pointer;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.symptom-card:hover{
+transform:translateY(-3px);
+box-shadow:0 8px 18px rgba(0,0,0,0.2);
+}
+
+/* popup */
+.popup{
+display:flex;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+justify-content:center;
+align-items:center;
+z-index:999;
+}
+
+.popup-box{
+background:white;
+padding:40px;
+border-radius:15px;
+text-align:center;
+width:380px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+animation:popupAnimation 0.4s ease;
+}
+
+.success-icon{
+font-size:50px;
+color:#00b894;
+margin-bottom:10px;
+}
+
+.popup-box button{
+margin-top:20px;
+padding:10px 25px;
+border:none;
+background:#00b894;
+color:white;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+}
+
+.popup-box button:hover{
+background:#019874;
+}
+
+@keyframes popupAnimation{
+from{
+transform:scale(0.7);
+opacity:0;
+}
+to{
+transform:scale(1);
+opacity:1;
+}
+}
+
+/* checkbox */
+
+.symptom-card input{
+width:16px;
+height:16px;
+}
+
+/* submit */
+
+.submit-box{
+text-align:center;
+margin-top:40px;
+}
+
+.submit-box button{
+background:linear-gradient(135deg,#007bff,#00c6ff);
+color:white;
+border:none;
+padding:12px 40px;
+font-size:18px;
+border-radius:30px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.submit-box button:hover{
+transform:translateY(-2px);
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* responsive */
+
+@media(max-width:1200px){
+.symptom-grid{
+grid-template-columns:repeat(4,1fr);
+}
+}
+
+@media(max-width:768px){
+.symptom-grid{
+grid-template-columns:repeat(2,1fr);
+}
+}
+
+/* logout */
+
+.logout-btn{
+background:#ff4d4d;
+color:white;
+padding:8px 18px;
+border-radius:6px;
+text-decoration:none;
+}
+
+.logout-btn:hover{
+background:#e60000;
+}
+
+.welcome-card{
+background:linear-gradient(135deg,#00b894,#00cec9);
+color:white;
+padding:18px 30px;
+border-radius:12px;
+width:fit-content;
+margin:20px auto;
+box-shadow:0 6px 15px rgba(0,0,0,0.2);
+font-size:20px;
+}
+
+/* Result hello */
+.user-name{
+font-weight:bold;
+color:#fff;
+}
+
+.age-badge{
+background:white;
+color:#00b894;
+padding:4px 12px;
+border-radius:20px;
+font-size:14px;
+margin-left:10px;
+}
+
+.wave{
+font-size:24px;
+margin-right:5px;
+}

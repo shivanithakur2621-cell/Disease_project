@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Appointment</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+<h2 class="logo">Shivani Clinic</h2>
+
+<ul class="nav-links">
+<li><a href="{{ url_for('home') }}">Home</a></li>
+<li><a href="{{ url_for('services') }}">Services</a></li>
+<li><a href="{{ url_for('appointment') }}">Appointment</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+
+<section class="appointment-section">
+
+<div class="appointment-container">
+
+<h2>Book an Appointment</h2>
+
+<form method="POST">
+
+<div class="form-row">
+<input type="text" name="first_name" placeholder="First Name" required>
+<input type="text" name="last_name" placeholder="Last Name" required>
+</div>
+
+<div class="form-row">
+
+<select name="gender" required>
+<option value="">Select Gender</option>
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+
+<input type="number" name="age" placeholder="Age" required>
+
+</div>
+
+<input type="tel" name="phone" placeholder="Phone Number" required>
+
+<div class="form-row">
+<input type="date" name="date" required>
+<input type="time" name="time" required>
+</div>
+
+<textarea name="message" placeholder="Describe your problem..."></textarea>
+
+<button type="submit" class="appointment-btn">
+Book Appointment
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+
+{% if success %}
+
+<div id="appointmentPopup" class="popup">
+  <div class="popup-box">
+
+    <div class="success-icon">✔</div>
+
+    <h2>Appointment Sent!</h2>
+
+    <p>Your appointment request has been received.<br>
+    Shivani Clinic will contact you soon.</p>
+
+    <button onclick="goHome()">OK</button>
+
+  </div>
+</div>
+
+{% endif %}
+
+<script>
+
+function goHome(){
+    window.location.href = "/";
+}
+
+</script>
+
+</body>
+</html>

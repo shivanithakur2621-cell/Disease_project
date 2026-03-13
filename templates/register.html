@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shivani Clinic</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Website navbar -->
+<nav class="navbar">
+  <h2 class="logo">Shivani Clinic</h2>
+
+  <ul class="nav-links">
+    <li><a href="{{ url_for('home') }}">Home</a></li>
+    <li><a href="{{ url_for('home') }}#about">About</a></li>
+    <li><a href="{{ url_for('services') }}">Services</a></li>
+    <li><a href="{{ url_for('home') }}#contact">Contact</a></li>
+  </ul>
+
+  <a href="{{ url_for('services') }}" class="find-btn">
+    🔍 Find Disease
+  </a>
+</nav>
+  <!-- ================= REGISTER FORM ================= -->
+
+<div class="register-wrapper">
+  
+  <div class="register-card">
+    <h4>For Our Services Please Register here.</h4>
+    <h3>Create Account</h3>
+
+    <form method="POST" action="{{ url_for('register') }}">
+
+      <div class="input-group">
+        <input type="text" name="name" placeholder="Full Name" required>
+      </div>
+
+      <div class="input-group">
+        <input type="email" name="email" placeholder="Email Address" required>
+      </div>
+
+      <div class="input-group">
+        <input type="password" name="password" placeholder="Password" required>
+      </div>
+
+      <button type="submit" class="register-btn">Register</button>
+
+    </form>
+
+    <p class="login-text">
+      Already have account?
+      <a href="{{ url_for('login') }}">Login</a>
+    </p>
+
+  </div>
+
+</div>
